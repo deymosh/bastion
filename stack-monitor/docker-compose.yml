@@ -11,7 +11,7 @@ x-logging: &logging
 services:
   portainer:
     # Pinned by digest (tag kept for readability). Pinned 2026-09-09.
-    image: portainer/portainer-ce:2.45.1@sha256:4d616db18cfeb5dd41a69c0958bc825c84483ea9cde1106eb82a5d26f3bd8b0e
+    image: portainer/portainer-ce:2.45.4@sha256:18616fff2998f8ca0e8ebe7f028658ae1682859cf43f212f81a849c1093ad639
     container_name: portainer
     logging: *logging
     restart: unless-stopped
@@ -29,7 +29,7 @@ services:
 
   grafana:
     # Pinned by digest (tag kept for readability). Pinned 2026-09-09.
-    image: grafana/grafana:13.2.2@sha256:ac461fb352abc50da10a51c7d02462e9c05488f11f53f14b3ad79a8145f638a0
+    image: grafana/grafana:13.3.2@sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101
     container_name: grafana
     logging: *logging
     restart: unless-stopped
@@ -57,7 +57,7 @@ services:
 
   node-exporter:
     # Pinned by digest (tag kept for readability). Pinned 2026-09-09.
-    image: prom/node-exporter:v1.12.1@sha256:1b4e4438faca4dd7e001dd445d161a4a2091b0fededa84093b3a8dfeae1f1be0
+    image: prom/node-exporter:v1.13.1@sha256:7296504d4ada44b7d7ab4431e27e9f9900d8488f8d55842f4b12ae2704e16dfe
     container_name: node-exporter
     logging: *logging
     restart: unless-stopped
@@ -84,7 +84,7 @@ services:
 
   prometheus:
     # Pinned by digest (tag kept for readability). Pinned 2026-09-09.
-    image: prom/prometheus:v3.15.0@sha256:efd719c99d83b060d9daefdcf00360461adf279f45ef5391f8d111892118753e
+    image: prom/prometheus:v3.16.0@sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06
     container_name: prometheus
     logging: *logging
     restart: unless-stopped
